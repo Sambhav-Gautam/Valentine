@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Will You Be My Valentine? 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Music Player -->
+    <div class="music-control" id="musicControl">
+        <span class="music-icon">🎵</span>
+        <span class="music-text">Click for Music</span>
+    </div>
+    <!-- Background Music -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+        <source src="https://www.bensound.com/bensound-music/bensound-slowmotion.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Speech Bubble for No Button -->
+    <div class="speech-bubble" id="speechBubble"></div>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Heart cursor trail -->
+    <div class="heart-trail-container" id="heartTrailContainer"></div>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Stage 1: Initial Question -->
+        <div class="stage active" id="stage1">
+            <div class="card glass-card">
+                <!-- Cute Bear Character -->
+                <div class="cute-character">
+                    <div class="bear">
+                        <div class="bear-ear left"></div>
+                        <div class="bear-ear right"></div>
+                        <div class="bear-face">
+                            <div class="bear-eye left">
+                                <div class="eye-shine"></div>
+                            </div>
+                            <div class="bear-eye right">
+                                <div class="eye-shine"></div>
+                            </div>
+                            <div class="bear-nose"></div>
+                            <div class="bear-blush left"></div>
+                            <div class="bear-blush right"></div>
+                            <div class="bear-mouth"></div>
+                        </div>
+                        <div class="bear-heart">💕</div>
+                    </div>
+                </div>
+                <h1 class="title gradient-text">Will You Be My Valentine?</h1>
+                <p class="subtitle">I promise to make every moment magical with you...</p>
+                <div class="button-container">
+                    <button class="btn btn-yes" id="yesBtn1">Yes! 💕</button>
+                    <button class="btn btn-no" id="noBtn1">No</button>
+                </div>
+                <div class="attempt-counter" id="attemptCounter">
+                    <span id="attemptText"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stage 2: Getting Desperate -->
+        <div class="stage" id="stage2">
+            <div class="card glass-card">
+                <div class="cute-character">
+                    <div class="bear sad">
+                        <div class="bear-ear left"></div>
+                        <div class="bear-ear right"></div>
+                        <div class="bear-face">
+                            <div class="bear-eye left crying">
+                                <div class="eye-shine"></div>
+                                <div class="tear"></div>
+                                <div class="tear delay"></div>
+                            </div>
+                            <div class="bear-eye right crying">
+                                <div class="eye-shine"></div>
+                                <div class="tear"></div>
+                                <div class="tear delay"></div>
+                            </div>
+                            <div class="bear-nose"></div>
+                            <div class="bear-blush left"></div>
+                            <div class="bear-blush right"></div>
+                            <div class="bear-mouth sad"></div>
+                        </div>
+                        <div class="bear-heart broken">💔</div>
+                        <div class="tear-puddle"></div>
+                    </div>
+                </div>
+                <h1 class="title gradient-text">Are You Really Sure?</h1>
+                <p class="subtitle">My little heart is breaking into pieces...</p>
+                <div class="button-container growing-yes">
+                    <button class="btn btn-yes big" id="yesBtn2">YES PLEASE! 💖</button>
+                    <button class="btn btn-no small" id="noBtn2">no...</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stage 3: More Desperate -->
+        <div class="stage" id="stage3">
+            <div class="card glass-card">
+                <div class="cute-character">
+                    <div class="bear begging">
+                        <div class="bear-ear left"></div>
+                        <div class="bear-ear right"></div>
+                        <div class="bear-face">
+                            <div class="bear-eye left big-eyes">
+                                <div class="eye-shine big"></div>
+                            </div>
+                            <div class="bear-eye right big-eyes">
+                                <div class="eye-shine big"></div>
+                            </div>
+                            <div class="bear-nose"></div>
+                            <div class="bear-blush left intense"></div>
+                            <div class="bear-blush right intense"></div>
+                            <div class="bear-mouth pleading"></div>
+                        </div>
+                        <div class="paws-up">
+                            <div class="paw left">�</div>
+                            <div class="paw right">🐾</div>
+                        </div>
+                    </div>
+                </div>
+                <h1 class="title gradient-text">Please Please Please!</h1>
+                <p class="subtitle">I'm literally begging you right now...</p>
+                <div class="button-container">
+                    <button class="btn btn-yes huge" id="yesBtn3">OKAY FINE YES! 💗</button>
+                    <button class="btn btn-no tiny" id="noBtn3">no</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stage 4: Final Stage -->
+        <div class="stage" id="stage4">
+            <div class="card glass-card shake">
+                <div class="cute-character">
+                    <div class="bear hopeful">
+                        <div class="bear-ear left"></div>
+                        <div class="bear-ear right"></div>
+                        <div class="bear-face">
+                            <div class="bear-eye left sparkle-eyes">
+                                <div class="eye-shine big"></div>
+                            </div>
+                            <div class="bear-eye right sparkle-eyes">
+                                <div class="eye-shine big"></div>
+                            </div>
+                            <div class="bear-nose"></div>
+                            <div class="bear-blush left intense"></div>
+                            <div class="bear-blush right intense"></div>
+                            <div class="bear-mouth hopeful"></div>
+                        </div>
+                        <div class="holding-heart">
+                            <div class="big-heart">❤️</div>
+                        </div>
+                    </div>
+                </div>
+                <h1 class="title gradient-text">This Is Your Last Chance!</h1>
+                <p class="subtitle">The No button has accepted defeat...</p>
+                <div class="button-container only-yes">
+                    <button class="btn btn-yes massive" id="yesBtn4">YES! 💝</button>
+                    <button class="btn btn-yes massive" id="yesBtn5">ABSOLUTELY YES! 💘</button>
+                    <button class="btn btn-yes massive" id="yesBtn6">OF COURSE YES! 💓</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Stage -->
+        <div class="stage" id="stageSuccess">
+            <div class="card glass-card success-card">
+                <div class="success-animation">
+                    <div class="heart-explosion" id="heartExplosion"></div>
+                    <div class="cute-character">
+                        <div class="bear happy">
+                            <div class="bear-ear left"></div>
+                            <div class="bear-ear right"></div>
+                            <div class="bear-face">
+                                <div class="bear-eye left happy-eyes"></div>
+                                <div class="bear-eye right happy-eyes"></div>
+                                <div class="bear-nose"></div>
+                                <div class="bear-blush left super-blush"></div>
+                                <div class="bear-blush right super-blush"></div>
+                                <div class="bear-mouth super-happy"></div>
+                            </div>
+                            <div class="celebration-hearts">
+                                <span>💕</span><span>💖</span><span>💗</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h1 class="title rainbow-text">YAAAY!</h1>
+                <h2 class="success-subtitle">I Knew You'd Say Yes!</h2>
+                <p class="love-message" id="loveMessage"></p>
+                <div class="couple-hearts">
+                    <span class="heart-left">💕</span>
+                    <span class="heart-right">💕</span>
+                    <span class="forever">Forever Together</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Love Quotes Popup -->
+    <div class="love-quote" id="loveQuote"></div>
+
+    <!-- Start Screen Overlay -->
+    <div class="start-overlay" id="startOverlay">
+        <div class="start-content">
+            <div class="start-hearts">💕💖💗</div>
+            <h2>A Special Message Awaits...</h2>
+            <button class="btn btn-start" id="startBtn">Click to Begin 💕</button>
+            <p class="start-note">🎵 With romantic music</p>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
